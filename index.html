@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090909"><meta name="description" content="مكتبة الأكرف AL-AKRAF LIBRARY، أرشيف رقمي للقصائد والإصدارات والمجالس.">
+<link rel="manifest" href="/manifest.webmanifest">
+<title>مكتبة الأكرف | AL-AKRAF LIBRARY</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap');
+:root{--bg:#090909;--panel:#121212;--panel2:#191919;--gold:#c9a45c;--gold2:#ead29b;--text:#f4f0e8;--muted:#aaa39a;--line:#2a2722;--white:#fff}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#332719 0,transparent 34%),var(--bg);color:var(--text);font-family:'IBM Plex Sans Arabic',system-ui,sans-serif}button,input{font:inherit}button{cursor:pointer}.shell{max-width:1240px;margin:auto;padding:0 22px}.topbar{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12;position:sticky;top:0;background:#090909eF;backdrop-filter:blur(16px);z-index:10}.brand{display:flex;align-items:center;gap:12px}.mark{width:43px;height:43px;border:1px solid var(--gold);border-radius:13px;display:grid;place-items:center;color:var(--gold2);font-size:22px;box-shadow:inset 0 0 18px #c9a45c18}.brand strong{display:block;font-size:17px;letter-spacing:.2px}.brand small{color:var(--gold);font-size:10px;letter-spacing:2px;direction:ltr;display:block}.nav{display:flex;gap:22px;align-items:center}.nav a{color:#c7c0b5;text-decoration:none;font-size:13px}.nav a:hover{color:var(--gold2)}.lang{background:transparent;color:var(--gold2);border:1px solid var(--line);padding:8px 12px;border-radius:10px}.hero{padding:76px 0 54px;display:grid;grid-template-columns:1.2fr .8fr;gap:38px;align-items:center}.eyebrow{color:var(--gold);font-size:12px;letter-spacing:2px}.hero h1{font-size:clamp(34px,5vw,62px);line-height:1.3;margin:14px 0}.hero h1 span{color:var(--gold2)}.hero p{color:var(--muted);line-height:2;max-width:650px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn{border:1px solid var(--gold);background:linear-gradient(135deg,#d8b875,#9b7435);color:#15110a;padding:12px 20px;border-radius:12px;font-weight:700}.btn.secondary{background:#ffffff08;color:var(--text);border-color:var(--line)}.seal{min-height:300px;border:1px solid #c9a45c44;border-radius:28px;background:radial-gradient(circle at center,#c9a45c1c,transparent 58%),linear-gradient(145deg,#191612,#0d0d0d);display:grid;place-items:center;position:relative;overflow:hidden}.seal:before,.seal:after{content:"";position:absolute;border:1px solid #c9a45c33;border-radius:50%;width:240px;height:240px}.seal:after{width:290px;height:290px}.seal-inner{text-align:center;z-index:1}.seal-inner b{font-size:68px;color:var(--gold2);font-weight:500}.seal-inner div{font-size:18px;letter-spacing:3px;direction:ltr;color:var(--gold)}.seal-inner small{display:block;color:#b9afa0;margin-top:12px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:8px 0 54px}.stat{background:linear-gradient(145deg,#171512,#101010);border:1px solid var(--line);padding:18px;border-radius:16px}.stat b{display:block;color:var(--gold2);font-size:23px}.stat span{color:var(--muted);font-size:12px}.section{padding:30px 0 50px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:20px}.section h2{font-size:25px;margin:6px 0}.section-head p{color:var(--muted);font-size:13px;margin:0}.searchbox{display:flex;gap:10px;max-width:560px;margin:20px 0}.searchbox input{width:100%;background:#151515;border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:white;outline:none}.searchbox input:focus{border-color:var(--gold)}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.chip{background:#151515;border:1px solid var(--line);color:#d8d0c4;padding:8px 13px;border-radius:999px;font-size:12px}.chip.active{border-color:var(--gold);color:var(--gold2);background:#c9a45c14}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.item{background:linear-gradient(145deg,#171717,#101010);border:1px solid var(--line);border-radius:17px;padding:18px;min-height:148px;transition:.2s}.item:hover{transform:translateY(-3px);border-color:#8d703e}.item-top{display:flex;justify-content:space-between;gap:12px;align-items:center}.tag{color:var(--gold);font-size:11px}.year{font-size:11px;color:#8f877d}.item h3{font-size:18px;margin:15px 0 7px}.item p{color:var(--muted);font-size:12px;line-height:1.8;margin:0}.empty{padding:35px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:15px;grid-column:1/-1}.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.feature{padding:20px;border-radius:16px;background:#141414;border:1px solid var(--line)}.feature .ico{font-size:23px;color:var(--gold2)}.feature h3{margin:10px 0 5px;font-size:16px}.feature p{margin:0;color:var(--muted);font-size:12px;line-height:1.8}.notice{padding:18px;border:1px solid #c9a45c45;background:#c9a45c0d;border-radius:14px;color:#d9c8a8;font-size:13px;line-height:1.9}.footer{border-top:1px solid var(--line);padding:26px 0 90px;color:#8e877d;font-size:12px;display:flex;justify-content:space-between;gap:16px}.mobilebar{display:none}.player{position:fixed;bottom:0;left:0;right:0;background:#111e;border-top:1px solid #c9a45c44;backdrop-filter:blur(15px);padding:12px 20px;z-index:20;display:none}.player.show{display:block}.player-row{max-width:1200px;margin:auto;display:flex;align-items:center;gap:14px}.player button{background:#c9a45c;color:#111;border:0;border-radius:50%;width:38px;height:38px}.player small{color:var(--muted)}.player audio{height:34px;max-width:260px}.hidden{display:none!important}
+@media(max-width:760px){.shell{padding:0 16px}.topbar{height:66px}.nav{display:none}.hero{grid-template-columns:1fr;padding:48px 0 30px}.seal{min-height:190px}.seal-inner b{font-size:48px}.stats{grid-template-columns:repeat(2,1fr);margin-bottom:30px}.grid,.feature-grid{grid-template-columns:1fr}.section{padding:24px 0 35px}.section-head{display:block}.footer{display:block;text-align:center}.footer span{display:block;margin:7px}.mobilebar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:15;background:#101010f2;border-top:1px solid var(--line);justify-content:space-around;padding:10px 4px calc(10px + env(safe-area-inset-bottom))}.mobilebar a{color:#c9bda9;text-decoration:none;font-size:11px}.player{bottom:58px}.player-row{flex-wrap:wrap}.player audio{max-width:100%;width:100%}}
+</style>
+</head>
+<body>
+<header class="topbar shell"><div class="brand"><div class="mark">أ</div><div><strong>مكتبة الأكرف</strong><small>AL-AKRAF LIBRARY</small></div></div><nav class="nav"><a href="#home">الرئيسية</a><a href="#archive">الأرشيف</a><a href="#features">المميزات</a><a href="#about">عن المكتبة</a></nav><button class="lang" id="langBtn">EN</button></header>
+<main class="shell" id="home">
+<section class="hero"><div><div class="eyebrow">الأرشيف الرقمي • الإصدار 3.0</div><h1>صوتٌ يبقى،<br><span>وأثرٌ لا يغيب.</span></h1><p>مكتبة الأكرف مساحة رقمية لتنظيم وأرشفة القصائد والإصدارات والمجالس والأعمال المرتبطة بالشيخ حسين الأكرف، في تجربة عربية أنيقة وسهلة البحث.</p><div class="actions"><a class="btn" href="#archive" style="text-decoration:none">تصفّح الأرشيف</a><button class="btn secondary" id="randomBtn">اكتشف عملاً عشوائياً</button></div></div><div class="seal"><div class="seal-inner"><b>أ</b><div>AL-AKRAF</div><small>مكتبة الأكرف</small></div></div></section>
+<section class="stats"><div class="stat"><b>1438–1442هـ</b><span>الفترة المدخلة من السجل المرسل</span></div><div class="stat"><b>أرشيف أولي</b><span>بيانات نصية قابلة للتوسعة</span></div><div class="stat"><b>RTL</b><span>واجهة عربية بالكامل</span></div><div class="stat"><b>3.0</b><span>الإصدار المستهدف</span></div></section>
+<section class="section" id="archive"><div class="section-head"><div><div class="eyebrow">ARCHIVE</div><h2>بوابة الأرشيف</h2><p>ابحث في الأعمال والسنوات والمناسبات الواردة في السجل.</p></div></div><div class="searchbox"><input id="search" type="search" placeholder="ابحث باسم القصيدة أو الإصدار أو السنة أو المناسبة..." aria-label="البحث في الأرشيف"></div><div class="filters" id="filters"><button class="chip active" data-year="all">الكل</button><button class="chip" data-year="1438">1438هـ</button><button class="chip" data-year="1439">1439هـ</button><button class="chip" data-year="1440">1440هـ</button><button class="chip" data-year="1441">1441هـ</button><button class="chip" data-year="1442">1442هـ</button></div><div class="grid" id="archiveGrid"></div></section>
+<section class="section" id="features"><div class="eyebrow">LIBRARY EXPERIENCE</div><h2>المكتبة كما ينبغي أن تكون</h2><div class="feature-grid"><article class="feature"><div class="ico">⌕</div><h3>بحث في الأرشيف</h3><p>فلترة فورية حسب العنوان والسنة والوصف من البيانات المدخلة.</p></article><article class="feature"><div class="ico">♫</div><h3>مشغل صوت أصلي</h3><p>تجهيز واجهة التشغيل. لن يظهر محتوى صوتي قبل إضافة ملفات مصرح باستخدامها.</p></article><article class="feature"><div class="ico">▣</div><h3>أرشيف موثق</h3><p>ربط القصائد بالإصدارات والمناسبات مع إبقاء المعلومات غير المتوفرة دون تخمين.</p></article><article class="feature"><div class="ico">◷</div><h3>خط زمني</h3><p>تنظيم المشاركات حسب السنوات الهجرية وإتاحة التوسع حتى 1448هـ.</p></article><article class="feature"><div class="ico">♡</div><h3>مفضلة المستخدم</h3><p>المرحلة التالية تضيف الحسابات والمفضلة ومزامنة البيانات.</p></article><article class="feature"><div class="ico">✧</div><h3>اكتشاف ذكي</h3><p>قاعدة منظمة تمهيداً للبحث المتقدم ومساعد AL-AKRAF AI.</p></article></div></section>
+<section class="section" id="about"><div class="eyebrow">ABOUT</div><h2>أرشيف يحترم التفاصيل</h2><div class="notice">المعلومات المعروضة مبنية على القائمة التي زودتني بها. القائمة الحالية تصل إلى محرم 1442هـ، لذلك لا أضع أعمالاً افتراضية للأعوام 1443–1448هـ. كما أن الصوتيات والفيديوهات غير مرفقة بعد، ولن أضع روابط تشغيل وهمية.</div></section>
+</main>
+<footer class="footer shell"><span>© مكتبة الأكرف AL-AKRAF LIBRARY</span><span>إصدار 3.0 • بناء أولي قابل للتطوير</span></footer>
+<nav class="mobilebar"><a href="#home">الرئيسية</a><a href="#archive">الأرشيف</a><a href="#features">المميزات</a><a href="#about">عن المكتبة</a></nav>
+<div class="player" id="player"><div class="player-row"><button id="playBtn" aria-label="تشغيل أو إيقاف">▶</button><div style="flex:1"><b id="trackName">ملفك الصوتي المحلي</b><br><small>تشغيل ملف تختاره من جهازك</small></div><input type="file" id="audioFile" accept="audio/*" aria-label="اختر ملفاً صوتياً"><audio id="audio" controls></audio></div></div>
+<script>
+const entries=[
+{title:"إصدار كبرياء",year:"1438",type:"إصدار",desc:"إصدار شهر محرم 1438هـ، بعشر قصائد."},
+{title:"وينك نصلي سوا",year:"1438",type:"قصيدة استديو",desc:"قصيدة استديو منفردة لشهر محرم 1438هـ."},
+{title:"ليالي موسم عاشوراء",year:"1438",type:"مجالس",desc:"مجمع سيد الشهداء، الضاحية الجنوبية، لبنان."},
+{title:"خذك إليّ",year:"1438",type:"قصيدة استديو",desc:"قصيدة استديو منفردة لزيارة الأربعين 1438هـ."},
+{title:"أينك طالب ثار حبيبي",year:"1438",type:"مجلس",desc:"ليلة 11 صفر 1438هـ، قاعة الحوراء، بيروت."},
+{title:"زيارة الأربعين في كربلاء",year:"1438",type:"زيارة",desc:"من القصائد المذكورة: أتينا مع الركب، تجمعنا الزيارة، يا زاير، بويه."},
+{title:"أنت الحرية",year:"1438",type:"تأبين",desc:"تأبين السيد الإمام الخميني، قاعة الحوراء، بيروت."},
+{title:"زيارة الإمام الكاظم في بغداد",year:"1438",type:"زيارة",desc:"منها: يا دائم الفضل، ودي أضمه اليوم، واقف بباب الحوائج."},
+{title:"الإسم الأعظم",year:"1438",type:"مجلس",desc:"ليلة 19 رمضان 1438هـ، مسجد القائم، لبنان."},
+{title:"الوداع الأخير",year:"1438",type:"مجلس",desc:"وقفة أمير المؤمنين، ليلة 21 رمضان 1438هـ."},
+{title:"جمرة الصادق",year:"1438",type:"مجلس",desc:"ليلة استشهاد الإمام جعفر الصادق، مرقد زيد بن صوحان، البصرة."},
+{title:"إصدار بين عباس و بيني",year:"1439",type:"إصدار",desc:"إصدار شهر محرم 1439هـ، بثمان قصائد."},
+{title:"ليالي موسم عاشوراء",year:"1439",type:"مجالس",desc:"مجمع سيد الشهداء، الضاحية الجنوبية، لبنان."},
+{title:"الحسين إلتزام",year:"1439",type:"مجلس",desc:"القصيدة الثانية: حرز العفاف، ليلة 28 محرم، هيئة عاشوراء، بغداد."},
+{title:"غيمة الخيل",year:"1439",type:"مجلس",desc:"من القصائد: حن عليه، مشاية، ليلة 29 محرم، بغداد."},
+{title:"زيارة الأربعين في كربلاء",year:"1439",type:"زيارة",desc:"منها: خلوني عنده باقي أيامي، تشمت الناس، زاير يا عباس."},
+{title:"سلام على أم ياسين",year:"1439",type:"مجلس",desc:"ليلة شهادة الزهراء 1439هـ، موكب السيدة زينب، لبنان."},
+{title:"في الدار البتول",year:"1439",type:"مجلس",desc:"شهادة الزهراء 1439هـ، قاعة الحوراء، بيروت."},
+{title:"زيارة الإمام الكاظم في بغداد",year:"1439",type:"زيارة",desc:"منها: يا نسيم الكاظمية، عهد عليه، حملنا الرسالة الحسينية."},
+{title:"أختارك الله العلي",year:"1439",type:"مجلس",desc:"ليلة 21 رمضان 1439هـ، موكب السيدة زينب، لبنان."},
+{title:"إصدار محضر الله",year:"1440",type:"إصدار",desc:"إصدار شهر محرم 1440هـ، بتسع قصائد."},
+{title:"حاير",year:"1440",type:"مجلس",desc:"ليلة 1 محرم 1440هـ، حسينية سيد الشهداء، كربلاء."},
+{title:"كرامة",year:"1440",type:"مجلس",desc:"القصيدة الثانية: صورة حزينة، ليلة 2 محرم، كربلاء."},
+{title:"ودعونا",year:"1440",type:"مجلس",desc:"ليلة 3 محرم 1440هـ، حسينية سيد الشهداء، كربلاء."},
+{title:"يا قمرنا",year:"1440",type:"مجلس",desc:"منها: ربيت أولادي، كلمة ما ننساها، ليلة 4 محرم."},
+{title:"حسيني",year:"1440",type:"مجلس",desc:"القصيدة الثانية: عندي عقيدة، ليلة 5 محرم، كربلاء."},
+{title:"بيه حسرة",year:"1440",type:"مجلس",desc:"القصيدة الثانية: ميثم وعمار، ليلة 6 محرم، كربلاء."},
+{title:"عوف النهر",year:"1440",type:"مجلس",desc:"القصيدة الثانية: ألف صوت، ليلة 7 محرم، كربلاء."},
+{title:"ظلمة الغاضرية",year:"1440",type:"مجلس",desc:"ليلة 9 محرم 1440هـ، نادي النفط، بغداد."},
+{title:"أمهلني ساعة",year:"1440",type:"مجلس",desc:"منها: عهد، تقيمج فاطمة، ليلة 10 محرم، بغداد."},
+{title:"أفلح من تزكى",year:"1440",type:"مجلس",desc:"ليلة 11 محرم 1440هـ، العتبة العباسية."},
+{title:"يا غريبة",year:"1440",type:"مجلس",desc:"ليلة 12 محرم 1440هـ، حسينية سيد الشهداء، كربلاء."},
+{title:"المحكمة",year:"1440",type:"مجلس",desc:"منها: العروة الوثقى، ليلة 15 محرم، هيئة عاشوراء، بغداد."},
+{title:"غاب السجاد",year:"1440",type:"مجلس",desc:"ليلة استشهاد الإمام السجاد 1440هـ، دار الحكمة، لندن."},
+{title:"زيارة الأربعين في كربلاء",year:"1440",type:"زيارة",desc:"منها: كلي انتظار، شرطها الولاية، كل أيامي، نزورك يا قمرنا."},
+{title:"ليش الغياب",year:"1440",type:"قصيدة استديو",desc:"قصيدة استديو منفردة لليالي الفاطمية 1440هـ."},
+{title:"جناحين",year:"1440",type:"مجلس",desc:"منها: ويلٌ لمن آذاها، لا تبجين يا زينب، كربلاء."},
+{title:"خاتم سليمان",year:"1440",type:"مجلس",desc:"مجموعة قصائد في الليالي الفاطمية، جمادى الثانية 1440هـ، لندن."},
+{title:"آية كربلاء",year:"1440",type:"مجلس",desc:"يوم وفاة السيدة زينب 1440هـ، من أمام مقام السيدة زينب، سوريا."},
+{title:"زيارة الإمام الكاظم في بغداد",year:"1440",type:"زيارة",desc:"منها: ما ترحم ونينه، على بابك واقف قلبي، رضاكم، مساكين."},
+{title:"أين معز الأولياء",year:"1440",type:"مجلس",desc:"ليلة استشهاد الإمام الصادق 1440هـ، صور، لبنان."},
+{title:"إصدار مستحيل",year:"1441",type:"إصدار",desc:"إصدار شهر محرم 1441هـ، بإحدى عشرة قصيدة."},
+{title:"مو حب في العمر",year:"1441",type:"مجلس",desc:"منها: سر انتصاري، شهر الإباء، ليلة 1 محرم، قم."},
+{title:"ثورتك قرآن",year:"1441",type:"مجلس",desc:"القصيدة الثانية: من عفتني، ليلة 2 محرم، قم."},
+{title:"الكوكب الدري",year:"1441",type:"مجلس",desc:"القصيدة الثانية: إهديني، ليلة 3 محرم، قم."},
+{title:"أمي أول",year:"1441",type:"مجلس",desc:"ليلة 4 محرم 1441هـ، الحسينية البحرانية، قم."},
+{title:"سلامي",year:"1441",type:"مجلس",desc:"قصيدة نافع بن هلال، ليلة 5 محرم، قم."},
+{title:"خبرني بقرارك",year:"1441",type:"مجلس",desc:"ليلة 7 محرم 1441هـ، الحسينية البحرانية، قم."},
+{title:"إبن الحسن",year:"1441",type:"مجلس",desc:"ليلة 8 محرم 1441هـ، قم."},
+{title:"يا إلهي",year:"1441",type:"مجلس",desc:"ليلة 9 محرم 1441هـ، الحسينية البحرانية، قم."},
+{title:"قيامة المنحر",year:"1441",type:"مجلس",desc:"ليلة 10 محرم 1441هـ، الحسينية البحرانية، قم."},
+{title:"مو بس خيمنا",year:"1441",type:"مجلس",desc:"ليلة 11 محرم 1441هـ، حسينية سيد الشهداء، كربلاء."},
+{title:"وين الغوالي",year:"1441",type:"مجلس",desc:"القصيدة الثانية: مستحيل، ليلة 12 محرم، كربلاء."},
+{title:"حافظًا لحسينه",year:"1441",type:"مجلس",desc:"القصيدة الثانية: ومن الحب ما قتل، ليلة 19 محرم، بغداد."},
+{title:"الأميرة",year:"1441",type:"مجلس",desc:"منها: أعد تشكيل أحزاني، أنظر إلي، صباحه غير، بغداد."},
+{title:"زيارة الأربعين في كربلاء",year:"1441",type:"زيارة",desc:"منها: ما ودنا نرجع، فروا إلى الله، حنين الأربعين، رب أرجعون."},
+{title:"أعلني الجهاد",year:"1441",type:"مجلس",desc:"القصيدة الثانية: بأسي كربلائي، ليلة استشهاد الزهراء، لبنان."},
+{title:"بيها توسلنا",year:"1441",type:"مجلس",desc:"ليلة وفاة السيدة زينب 1441هـ، لبنان."},
+{title:"منكم الأمان",year:"1441",type:"مجالس",desc:"ليالي شعبان 1441هـ، هيئة الروضتين، بيروت."},
+{title:"ما نيستك يا علي",year:"1441",type:"مجلس",desc:"ليلة 21 رمضان 1441هـ، لبنان."},
+{title:"عيدچ شلونه",year:"1441",type:"مجلس",desc:"الليالي العلوية 1441هـ، هيئة الروضتين، بيروت."},
+{title:"إصدار آنه بخير",year:"1442",type:"إصدار",desc:"إصدار شهر محرم 1442هـ، بإحدى عشرة قصيدة."},
+{title:"حزني ما يموت",year:"1442",type:"قصيدة",desc:"ليلة 1 محرم، قم. ورد في القائمة أنها نزلت."},
+{title:"راجعين",year:"1442",type:"قصيدة",desc:"ليلة 2 محرم، قم. ورد في القائمة أنها نزلت."},
+{title:"يا ثار الله",year:"1442",type:"قصيدة",desc:"ليلة 3 محرم، قم. ورد في القائمة أنها نزلت."},
+{title:"غريب الكوفة",year:"1442",type:"قصيدة",desc:"ليلة 4 محرم، قم. ورد في القائمة أنها نزلت."},
+{title:"طهر قلبي",year:"1442",type:"قصيدة",desc:"ليلة 5 محرم، قم. ورد في القائمة أنها نزلت."},
+{title:"من يبارز؟",year:"1442",type:"قصيدة",desc:"ليلة 6 محرم، قم. ورد في القائمة أنها نزلت."},
+{title:"عاشت إيدك",year:"1442",type:"قصيدة",desc:"ليلة 7 محرم، قم. ورد في القائمة أنها نزلت."},
+{title:"يبني يبني",year:"1442",type:"قصيدة",desc:"ليلة 8 محرم، قم. ورد في القائمة أنها نزلت."},
+{title:"اوعديني",year:"1442",type:"قصيدة",desc:"ليلة 10 محرم، قم. ورد في القائمة أنها نزلت."},
+{title:"الليلة وحدي",year:"1442",type:"قصيدة",desc:"ليلة 11 محرم، قم. ورد في القائمة أنها نزلت."},
+{title:"شيبت راس المصيبة",year:"1442",type:"قصيدة",desc:"ليلة 12 محرم، قم. ورد في القائمة أنها نزلت."},
+{title:"الله أكبر",year:"1442",type:"قصيدة",desc:"ليلة 13 محرم، قم. ورد في القائمة أنها نزلت."}
+];
+let selectedYear="all";
+const grid=document.getElementById("archiveGrid"),search=document.getElementById("search");
+function render(){const q=search.value.trim().toLowerCase();const list=entries.filter(x=>(selectedYear==="all"||x.year===selectedYear)&&[x.title,x.year,x.type,x.desc].join(" ").toLowerCase().includes(q));grid.innerHTML=list.length?list.map(x=>'<article class="item"><div class="item-top"><span class="tag">'+x.type+'</span><span class="year">'+x.year+'هـ</span></div><h3>'+x.title+'</h3><p>'+x.desc+'</p></article>').join(""):'<div class="empty">ما لقينا نتيجة مطابقة. جرّب كلمة ثانية.</div>'}
+document.getElementById("filters").addEventListener("click",e=>{const b=e.target.closest("button[data-year]");if(!b)return;selectedYear=b.dataset.year;document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("active",x===b));render()});search.addEventListener("input",render);render();
+document.getElementById("randomBtn").onclick=()=>{const item=entries[Math.floor(Math.random()*entries.length)];search.value=item.title;selectedYear="all";document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("active",x.dataset.year==="all"));render();document.getElementById("archive").scrollIntoView({behavior:"smooth"});};
+const fileInput=document.getElementById("audioFile"),audio=document.getElementById("audio"),player=document.getElementById("player");fileInput.addEventListener("change",()=>{const f=fileInput.files[0];if(!f)return;if(audio.dataset.url)URL.revokeObjectURL(audio.dataset.url);const url=URL.createObjectURL(f);audio.src=url;audio.dataset.url=url;document.getElementById("trackName").textContent=f.name;player.classList.add("show");audio.play().catch(()=>{});document.getElementById("playBtn").textContent="Ⅱ"});document.getElementById("playBtn").onclick=()=>{if(!audio.src)return;if(audio.paused){audio.play();document.getElementById("playBtn").textContent="Ⅱ"}else{audio.pause();document.getElementById("playBtn").textContent="▶"}};audio.addEventListener("play",()=>document.getElementById("playBtn").textContent="Ⅱ");audio.addEventListener("pause",()=>document.getElementById("playBtn").textContent="▶");
+document.getElementById("langBtn").onclick=()=>alert("الواجهة الإنجليزية قيد التطوير في مرحلة تعدد اللغات.");
+if("serviceWorker"in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("/sw.js").catch(()=>{}));
+</script></body></html>
