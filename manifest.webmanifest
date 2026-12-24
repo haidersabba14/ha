@@ -1,20 +1,19 @@
 {
   "name": "الأكرف",
   "short_name": "الأكرف",
-  "description": "الأرشيف الرقمي لأعمال الشيخ حسين الأكرف",
-  "lang": "ar",
-  "dir": "rtl",
+  "description": "المكتبة الرقمية لأعمال الشيخ حسين الأكرف",
   "start_url": "/",
-  "scope": "/",
   "display": "standalone",
   "background_color": "#090b09",
   "theme_color": "#090b09",
+  "lang": "ar",
+  "dir": "rtl",
   "icons": [
     {
-      "src": "/assets/akraf-mark.svg",
+      "src": "/assets/mark.svg",
       "sizes": "any",
       "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "purpose": "any"
     }
   ]
 }
