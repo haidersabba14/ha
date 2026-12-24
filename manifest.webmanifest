@@ -1,12 +1,12 @@
 {
-  "name": "مكتبة الأكرف AL-AKRAF LIBRARY",
-  "short_name": "مكتبة الأكرف",
-  "description": "الأرشيف الرقمي للقصائد والإصدارات والمجالس",
+  "name": "الأكرف | AL-AKRAF",
+  "short_name": "الأكرف",
+  "description": "المنصة الرقمية لأرشفة أعمال الشيخ حسين الأكرف",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#090909",
-  "theme_color": "#090909"
+  "background_color": "#101010",
+  "theme_color": "#101010"
 }
