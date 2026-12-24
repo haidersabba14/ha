@@ -1,4 +1,4 @@
-const CACHE = "al-akraf-library-v3-shell";
+const CACHE = "al-akraf-shell-v4";
 const SHELL = ["/", "/index.html", "/manifest.webmanifest"];
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(SHELL)));
