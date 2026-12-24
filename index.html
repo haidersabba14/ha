@@ -33,7 +33,7 @@
 const state={catalog:{items:[]},filter:"all",current:null};
 const $=s=>document.querySelector(s);
 const safe=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-async function load(){try{const r=await fetch("/data/catalog.json",{cache:"no-store"});if(r.ok)state.catalog=await r.json()}catch(e){}const items=state.catalog.items||[];$("#audioCount").textContent=items.filter(x=>x.audioUrl).length;$("#videoCount").textContent=items.filter(x=>x.videoUrl).length;$("#lyricCount").textContent=items.filter(x=>x.lyrics).length;renderAll();$("#year").textContent=new Date().getFullYear()}
+async function load(){try{const r=await fetch("/data/catalog.json",{cache:"no-store"});if(r.ok)state.catalog=await r.json()}catch(e){}const items=state.catalog.items||[];$("#audioCount").textContent=items.filter(x=>x.type==="audio"||x.audioUrl).length;$("#videoCount").textContent=items.filter(x=>x.type==="video"||x.videoUrl).length;$("#lyricCount").textContent=items.filter(x=>x.type==="lyrics"||x.lyrics).length;renderAll();$("#year").textContent=new Date().getFullYear()}
 function card(x){return '<article class="item" data-id="'+safe(x.id)+'"><div class="item-top"><div class="item-icon">'+(x.type==="video"?"▣":x.type==="lyrics"?"≋":"♫")+'</div><span class="tag">'+safe(x.category||"أرشيف")+'</span></div><h3>'+safe(x.title)+'</h3><p>'+safe(x.year||"")+'　'+safe(x.description||"")+'</p></article>'}
 function empty(msg){return '<div class="empty"><b>'+msg+'</b><p>المكتبة جاهزة لاستقبال الملفات الموثقة. لا توجد عناصر منشورة في هذا القسم حالياً.</p></div>'}
 function draw(target,items,msg){$(target).innerHTML=items.length?items.map(card).join(""):empty(msg)}
