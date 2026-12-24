@@ -1,5 +1,5 @@
 {
-  "name": "الأكرف | AL-AKRAF",
+  "name": "الأكرف",
   "short_name": "الأكرف",
   "description": "الأرشيف الرقمي لأعمال الشيخ حسين الأكرف",
   "lang": "ar",
@@ -7,8 +7,8 @@
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#0b0d0b",
-  "theme_color": "#0b0d0b",
+  "background_color": "#090b09",
+  "theme_color": "#090b09",
   "icons": [
     {
       "src": "/assets/akraf-mark.svg",
